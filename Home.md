@@ -1,5 +1,5 @@
-Welcome to the rsdb wiki!
+# RSDB wiki
 
-RSDB point cloud indices
+This wiki contains detailed descriptions of RSDB.
 
-[point_cloud_indices](point_cloud_indices)
+[Point cloud indices](point_cloud_indices)
