@@ -12,7 +12,7 @@ download file: `laszip-cli.exe` or `laszip.exe` or `laszip64.exe`
 
 **Reason:** 
 You created lots of layers in RSDB and you want to remove a large number of the layers.  
-Note: Single layer removal is supported by the web interface.
+*Note: Single layer removal is supported by the web interface.*
 
 **Solution:**
 Stop RSDB server. At RSDB folder there are subfolders containing the layers separated by layer type.
