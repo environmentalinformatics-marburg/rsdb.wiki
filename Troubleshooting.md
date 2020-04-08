@@ -28,3 +28,10 @@ Within that subfolders, folders named with the layer IDs are contained.
 Delete selected ID-folders to remove unneeded layers. *Make sure to only do this when RSDB is not running!* 
  
 Start RSDB again. RSDB automatically recognizes removed folders and removes cataloging data of that layers.
+
+### Uncovered issues
+
+RSDB issues are managed on [GitHub](https://github.com/environmentalinformatics-marburg/rsdb/issues).  
+
+If your issue is not listed on this current troubleshooting page check if the issue is listed already on [GitHub](https://github.com/environmentalinformatics-marburg/rsdb/issues).  
+Otherwise you can create a **[new issue message](https://github.com/environmentalinformatics-marburg/rsdb/issues/new)**.
