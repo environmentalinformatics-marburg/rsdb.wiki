@@ -1,3 +1,11 @@
+### Some layers are not listed on the web interface
+**Reason:**
+The list of layers may be not up to date, e.g. a RSDB task created a new layer.
+
+**Solution:**
+At some pages on the web interface is a "layer list reload"-button, e.g. on the "Layers"-tab on the top left. Just click this button.  
+Alternatively you can reload the web interface by your browser, e.g. by pressing "F5".
+
 ### Import of point cloud as '.laz' files fails
 
 **Reason:**
