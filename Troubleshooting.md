@@ -6,6 +6,16 @@ The list of layers may be not up to date, e.g. a RSDB task created a new layer.
 At some pages on the web interface is a "layer list reload"-button, e.g. on the "Layers"-tab on the top left. Just click this button.  
 Alternatively you can reload the web interface by your browser, e.g. by pressing "F5".
 
+### After point cloud LAS or LAZ files import to a new layer projection information is missing
+**Reason:**
+In the source LAS or LAZ files no projection information is given or in a unsupported format.
+
+**Solution:**
+One of the following three solutions:  
+- On the web interface set the projection information of the layer after the data import.
+- At data import task specify projection parameters epsg and/or proj4.
+- Use [LAStools](https://github.com/LAStools/LAStools.github.io/tree/master/download) to set projection information to LAS/LAZ files, e.g. `las2las.exe -i *.laz -olaz -epsg 32632`. LAStools can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
+
 ### Import of point cloud as '.laz' files fails
 
 **Reason:**
@@ -14,7 +24,7 @@ Bugs in an external library may lead to failed read of LAZ files. As soon as the
 **Solution:**
 Convert LAZ files to LAS files and import LAS files in RSDB.  
 laszip is needed for Format conversation from LAZ to LAS. It can be found here: [https://github.com/LAStools/LAStools.github.io/tree/master/download](https://github.com/LAStools/LAStools.github.io/tree/master/download)  
-download file: `laszip-cli.exe` or `laszip.exe` or `laszip64.exe`
+download file: `laszip-cli.exe` or `laszip.exe` or `laszip64.exe`. It can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
 
 ### Manually remove RSDB layers
 
