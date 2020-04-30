@@ -4,6 +4,7 @@
 - [Import of point cloud as '.laz' files fails](#Import-of-point-cloud-as-laz-files-fails)
 - [Manually remove RSDB layers](#manually-remove-rsdb-layers)
 - [Rename RSDB layer IDs](#rename-rsdb-layer-ids)
+- [Backup RSDB layers or copy layers to different RSDB servers](#backup-rsdb-layers-or-copy-layers-to-different-rsdb-servers)
 - [Uncovered issues](#uncovered-issues)
 
 ***
@@ -64,7 +65,7 @@ Start RSDB again. RSDB automatically recognizes removed folders and removes cata
 
 **Reason:**
 After layer creation the ID of the layer is fixed.  
-*Note: On the web interface layers are displayed by title that is, in difference to ID, changable at the web interface.*
+*Note: On the web interface layers are displayed by title that is, in difference to ID, changeable at the web interface.*
 
 
 **Solution:**
@@ -81,6 +82,25 @@ Within that subfolders, folders named with the layer IDs are contained.
 Rename selected ID-folders to change layer IDs. *Make sure to only do this when RSDB is not running!* 
  
 Start RSDB again. RSDB automatically recognizes changed folders and updates cataloging data of that layers.
+
+***
+### Backup RSDB layers or copy layers to different RSDB servers
+
+Stop RSDB server. At RSDB folder there are subfolders containing the layers separated by layer type.
+
+RSDB subfolders:
+* `pointcloud` for PointCloud (point cloud data)
+* `pointdb` for PointDB (obsolete type of point cloud data)
+* `rasterdb` for RasterDB (raster data)
+* `vectordb` for VectorDB (vector data: points, lines, polygons) (ROI and POI layers are implicit vector layers)
+
+Within that subfolders, folders named with the layer IDs are contained. All data of a layer is contained in that folder.  
+
+*Note: Layers may be linked to other layers. For example a pointcloud layer 'pointcloud1' may be linked to a visualization raster layer 'pointcloud1_rasterized'. For backup purposes you should make sure to include both layers.*
+
+Backup or copy some or all of the subfolders. *Make sure to only do this when RSDB is not running!* 
+ 
+Start RSDB again. RSDB automatically recognizes inserted/removed folders and updates cataloging data of that layers.
 
 ***
 ### Uncovered issues
