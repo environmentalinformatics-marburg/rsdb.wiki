@@ -1,3 +1,12 @@
+### Topics
+- [Some layers are not listed on the web interface](#Some-layers-are-not-listed-on-the-web-interface)
+- [After point cloud LAS or LAZ files import to a new layer projection information is missing](#After-point-cloud-LAS-or-LAZ-files-import-to-a-new-layer-projection-information-is-missing)
+- [Import of point cloud as '.laz' files fails](#Import-of-point-cloud-as-laz-files-fails)
+- [Manually remove RSDB layers](#manually-remove-rsdb-layers)
+- [Rename RSDB layer IDs](#rename-rsdb-layer-ids)
+- [Uncovered issues](#uncovered-issues)
+
+***
 ### Some layers are not listed on the web interface
 **Reason:**
 The list of layers may be not up to date, e.g. a RSDB task created a new layer.
@@ -6,6 +15,7 @@ The list of layers may be not up to date, e.g. a RSDB task created a new layer.
 At some pages on the web interface is a "layer list reload"-button, e.g. on the "Layers"-tab on the top left. Just click this button.  
 Alternatively you can reload the web interface by your browser, e.g. by pressing "F5".
 
+***
 ### After point cloud LAS or LAZ files import to a new layer projection information is missing
 **Reason:**
 In the source LAS or LAZ files no projection information is given or in a unsupported format.
@@ -16,6 +26,7 @@ One of the following three solutions:
 - At data import task specify projection parameters epsg and/or proj4.
 - Use [LAStools](https://github.com/LAStools/LAStools.github.io/tree/master/download) to set projection information to LAS/LAZ files, e.g. `las2las.exe -i *.laz -olaz -epsg 32632`. LAStools can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
 
+***
 ### Import of point cloud as '.laz' files fails
 
 **Reason:**
@@ -26,6 +37,7 @@ Convert LAZ files to LAS files and import LAS files in RSDB.
 laszip is needed for Format conversation from LAZ to LAS. It can be found here: [https://github.com/LAStools/LAStools.github.io/tree/master/download](https://github.com/LAStools/LAStools.github.io/tree/master/download)  
 download file: `laszip-cli.exe` or `laszip.exe` or `laszip64.exe`. It can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
 
+***
 ### Manually remove RSDB layers
 
 **Reason:** 
@@ -47,6 +59,30 @@ Delete selected ID-folders to remove unneeded layers. *Make sure to only do this
  
 Start RSDB again. RSDB automatically recognizes removed folders and removes cataloging data of that layers.
 
+***
+### Rename RSDB layer IDs
+
+**Reason:**
+After layer creation the ID of the layer is fixed.  
+*Note: On the web interface layers are displayed by title that is, in difference to ID, changable at the web interface.*
+
+
+**Solution:**
+Stop RSDB server. At RSDB folder there are subfolders containing the layers separated by layer type.
+
+RSDB subfolders:
+* `pointcloud` for PointCloud (point cloud data)
+* `pointdb` for PointDB (obsolete type of point cloud data)
+* `rasterdb` for RasterDB (raster data)
+* `vectordb` for VectorDB (vector data: points, lines, polygons) (ROI and POI layers are implicit vector layers)
+
+Within that subfolders, folders named with the layer IDs are contained.
+
+Rename selected ID-folders to change layer IDs. *Make sure to only do this when RSDB is not running!* 
+ 
+Start RSDB again. RSDB automatically recognizes changed folders and updates cataloging data of that layers.
+
+***
 ### Uncovered issues
 
 RSDB issues are managed on [GitHub](https://github.com/environmentalinformatics-marburg/rsdb/issues).  
