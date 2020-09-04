@@ -1,4 +1,5 @@
 ### Topics
+- [The Web interface is not displayed correctly or some data will not load](The-Web-interface-is-not-displayed-correctly-or-some-data-will-not-load)
 - [Some layers are not listed on the web interface](#Some-layers-are-not-listed-on-the-web-interface)
 - [After point cloud LAS or LAZ files import to a new layer projection information is missing](#After-point-cloud-LAS-or-LAZ-files-import-to-a-new-layer-projection-information-is-missing)
 - [Import of point cloud as '.laz' files fails](#Import-of-point-cloud-as-laz-files-fails)
@@ -6,6 +7,16 @@
 - [Rename RSDB layer IDs](#rename-rsdb-layer-ids)
 - [Backup RSDB layers or copy layers to different RSDB servers](#backup-rsdb-layers-or-copy-layers-to-different-rsdb-servers)
 - [Uncovered issues](#uncovered-issues)
+
+***
+### The Web interface is not displayed correctly or some data will not load
+**Reason:**
+There may be a problem with network connection to RSDB server or RSDB server is not running or not responsive.
+
+**Solution:**
+- Try reloading the web interface by your browser refresh-button or by pressing the refresh-key ("F5").
+- If RSDB is running locally check if it is actually running.
+- If RSDB is running locally try to stop and start RSDB server again.
 
 ***
 ### Some layers are not listed on the web interface
