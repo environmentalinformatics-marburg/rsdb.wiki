@@ -20,6 +20,10 @@
 - [Import of point cloud '.laz' files fails](#Import-of-point-cloud-laz-files-fails)
 
 
+#### Raster
+- [Missing projection information](#missing-projection-information)
+
+
 #### Other
 
 - [Uncovered issues](#uncovered-issues)
@@ -150,6 +154,23 @@ Bugs in an external library may lead to failed read of compressed LAZ files. As 
 Convert LAZ files to LAS files and import LAS files in RSDB.  
 laszip is needed for Format conversation from compressed '.laz' to uncompressed '.las'. It can be found here: [https://github.com/LAStools/LAStools.github.io/tree/master/download](https://github.com/LAStools/LAStools.github.io/tree/master/download)  
 download file: `laszip-cli.exe` or `laszip.exe` or `laszip64.exe`. It can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
+
+***
+#### Raster
+
+### Missing projection information
+
+**Reason:**
+Raster files or other raster data without projection information have been uploaded into a new raster layer.
+
+**Solution:**
+If projection is known
+- At file upload you may specify correct EPSG and/or PROJ4 information.
+- At raster layer details you may specify correct EPSG and/or PROJ4 information.
+
+If projection is unknown or not needed
+- You are able to show raster data in the viewer, but background maps are not available.
+- You can process the data, but reprojection of other data to this layer, e.g. vector data, is no available.
 
 
 ***
