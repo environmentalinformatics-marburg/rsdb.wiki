@@ -16,8 +16,8 @@
 
 #### Pointcloud
 
-- [After point cloud LAS or LAZ files import to a new layer projection information is missing](#After-point-cloud-LAS-or-LAZ-files-import-to-a-new-layer-projection-information-is-missing)
-- [Import of point cloud as '.laz' files fails](#Import-of-point-cloud-as-laz-files-fails)
+- [After point cloud file import to a new layer, projection information is missing ](#after-point-cloud-file-import-to-a-new-layer-projection-information-is-missing)
+- [Import of point cloud '.laz' files fails](#Import-of-point-cloud-laz-files-fails)
 
 
 #### Other
@@ -130,9 +130,9 @@ Start RSDB again. RSDB automatically recognizes inserted/removed folders and upd
 #### Pointcloud
 
 
-### After point cloud LAS or LAZ files import to a new layer projection information is missing
+### After point cloud file import to a new layer, projection information is missing 
 **Reason:**
-In the source LAS or LAZ files no projection information is given or in a unsupported format.
+In the source `.las` or `.laz` files projection information is missing or in an unsupported format.
 
 **Solution:**
 One of the following three solutions:  
@@ -141,14 +141,14 @@ One of the following three solutions:
 - Use [LAStools](https://github.com/LAStools/LAStools.github.io/tree/master/download) to set projection information to LAS/LAZ files, e.g. `las2las.exe -i *.laz -olaz -epsg 32632`. LAStools can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
 
 ***
-### Import of point cloud as '.laz' files fails
+### Import of point cloud '.laz' files fails
 
 **Reason:**
-Bugs in an external library may lead to failed read of LAZ files. As soon as the external library updates we will update it in RSDB. ('.las' files are read without external library.)
+Bugs in an external library may lead to failed read of compressed LAZ files. As soon as the external library updates we will update it in RSDB. Uncompressed LAS files, '.las', are read without external library.
 
 **Solution:**
 Convert LAZ files to LAS files and import LAS files in RSDB.  
-laszip is needed for Format conversation from LAZ to LAS. It can be found here: [https://github.com/LAStools/LAStools.github.io/tree/master/download](https://github.com/LAStools/LAStools.github.io/tree/master/download)  
+laszip is needed for Format conversation from compressed '.laz' to uncompressed '.las'. It can be found here: [https://github.com/LAStools/LAStools.github.io/tree/master/download](https://github.com/LAStools/LAStools.github.io/tree/master/download)  
 download file: `laszip-cli.exe` or `laszip.exe` or `laszip64.exe`. It can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
 
 
