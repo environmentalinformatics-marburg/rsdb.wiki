@@ -1,27 +1,33 @@
 ### Topics
-- [RSDB does not start with error: could not listen on port 8081](#rsdb-does-not-start-with-error-could-not-listen-on-port-8081)
+
+#### General
+
 - [The Web interface is not displayed correctly or some data will not load](#The-Web-interface-is-not-displayed-correctly-or-some-data-will-not-load)
+- [RSDB does not start with error: could not listen on port 8081](#rsdb-does-not-start-with-error-could-not-listen-on-port-8081)
 - [Some layers are not listed on the web interface](#Some-layers-are-not-listed-on-the-web-interface)
-- [After point cloud LAS or LAZ files import to a new layer projection information is missing](#After-point-cloud-LAS-or-LAZ-files-import-to-a-new-layer-projection-information-is-missing)
-- [Import of point cloud as '.laz' files fails](#Import-of-point-cloud-as-laz-files-fails)
+
+
+#### Administration
+
 - [Manually remove RSDB layers](#manually-remove-rsdb-layers)
 - [Rename RSDB layer IDs](#rename-rsdb-layer-ids)
 - [Backup RSDB layers or copy layers to different RSDB servers](#backup-rsdb-layers-or-copy-layers-to-different-rsdb-servers)
+
+
+#### Pointcloud
+
+- [After point cloud LAS or LAZ files import to a new layer projection information is missing](#After-point-cloud-LAS-or-LAZ-files-import-to-a-new-layer-projection-information-is-missing)
+- [Import of point cloud as '.laz' files fails](#Import-of-point-cloud-as-laz-files-fails)
+
+
+#### Other
+
 - [Uncovered issues](#uncovered-issues)
 
 ***
-### RSDB does not start with error: could not listen on port 8081
-**Reason:**
-The RSDB network port is already used by another application or another instance of RSDB.
-
-**Solution:**
-Try to identify the application that is bound to the network port and stop that application and then try to start RSDB server.  
-To identify the application you may open the port in your browser. e.g. for port 8081 type http://127.0.0.1:8081 and check what application is shown.
+#### General
 
 
-Or change RSDB server [configuration](https://environmentalinformatics-marburg.github.io/rsdb/docs/config.yaml) to a free network port. e.g. "port: 8087" and then try to start RSDB server.
-
-***
 ### The Web interface is not displayed correctly or some data will not load
 **Reason:**
 There may be a problem with network connection to RSDB server or RSDB server is not running or not responsive.
@@ -32,6 +38,16 @@ There may be a problem with network connection to RSDB server or RSDB server is 
 - If RSDB is running locally try to stop and start RSDB server again.
 
 
+***
+### RSDB does not start with error: could not listen on port 8081
+**Reason:**
+The RSDB network port is already used by another application or another instance of RSDB.
+
+**Solution:**
+Try to identify the application that is bound to the network port and stop that application and then try to start RSDB server.  
+To identify the application you may open the port in your browser. e.g. for port 8081 type http://127.0.0.1:8081 and check what application is shown.
+
+Or change RSDB server [configuration](https://environmentalinformatics-marburg.github.io/rsdb/docs/config.yaml) to a free network port. e.g. "port: 8087" and then try to start RSDB server.
 
 
 ***
@@ -44,28 +60,8 @@ At some pages on the web interface is a "layer list reload"-button, e.g. on the 
 Alternatively you can reload the web interface by your browser, e.g. by pressing "F5".
 
 ***
-### After point cloud LAS or LAZ files import to a new layer projection information is missing
-**Reason:**
-In the source LAS or LAZ files no projection information is given or in a unsupported format.
+#### Administration
 
-**Solution:**
-One of the following three solutions:  
-- On the web interface set the projection information of the layer after the data import.
-- At data import task specify projection parameters epsg and/or proj4.
-- Use [LAStools](https://github.com/LAStools/LAStools.github.io/tree/master/download) to set projection information to LAS/LAZ files, e.g. `las2las.exe -i *.laz -olaz -epsg 32632`. LAStools can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
-
-***
-### Import of point cloud as '.laz' files fails
-
-**Reason:**
-Bugs in an external library may lead to failed read of LAZ files. As soon as the external library updates we will update it in RSDB. ('.las' files are read without external library.)
-
-**Solution:**
-Convert LAZ files to LAS files and import LAS files in RSDB.  
-laszip is needed for Format conversation from LAZ to LAS. It can be found here: [https://github.com/LAStools/LAStools.github.io/tree/master/download](https://github.com/LAStools/LAStools.github.io/tree/master/download)  
-download file: `laszip-cli.exe` or `laszip.exe` or `laszip64.exe`. It can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
-
-***
 ### Manually remove RSDB layers
 
 **Reason:** 
@@ -87,13 +83,13 @@ Delete selected ID-folders to remove unneeded layers. *Make sure to only do this
  
 Start RSDB again. RSDB automatically recognizes removed folders and removes cataloging data of that layers.
 
+
 ***
 ### Rename RSDB layer IDs
 
 **Reason:**
 After layer creation the ID of the layer is fixed.  
 *Note: On the web interface layers are displayed by title that is, in difference to ID, changeable at the web interface.*
-
 
 **Solution:**
 Stop RSDB server. At RSDB folder there are subfolders containing the layers separated by layer type.
@@ -109,6 +105,7 @@ Within that subfolders, folders named with the layer IDs are contained.
 Rename selected ID-folders to change layer IDs. *Make sure to only do this when RSDB is not running!* 
  
 Start RSDB again. RSDB automatically recognizes changed folders and updates cataloging data of that layers.
+
 
 ***
 ### Backup RSDB layers or copy layers to different RSDB servers
@@ -130,6 +127,35 @@ Backup or copy some or all of the subfolders. *Make sure to only do this when RS
 Start RSDB again. RSDB automatically recognizes inserted/removed folders and updates cataloging data of that layers.
 
 ***
+#### Pointcloud
+
+
+### After point cloud LAS or LAZ files import to a new layer projection information is missing
+**Reason:**
+In the source LAS or LAZ files no projection information is given or in a unsupported format.
+
+**Solution:**
+One of the following three solutions:  
+- On the web interface set the projection information of the layer after the data import.
+- At data import task specify projection parameters epsg and/or proj4.
+- Use [LAStools](https://github.com/LAStools/LAStools.github.io/tree/master/download) to set projection information to LAS/LAZ files, e.g. `las2las.exe -i *.laz -olaz -epsg 32632`. LAStools can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
+
+***
+### Import of point cloud as '.laz' files fails
+
+**Reason:**
+Bugs in an external library may lead to failed read of LAZ files. As soon as the external library updates we will update it in RSDB. ('.las' files are read without external library.)
+
+**Solution:**
+Convert LAZ files to LAS files and import LAS files in RSDB.  
+laszip is needed for Format conversation from LAZ to LAS. It can be found here: [https://github.com/LAStools/LAStools.github.io/tree/master/download](https://github.com/LAStools/LAStools.github.io/tree/master/download)  
+download file: `laszip-cli.exe` or `laszip.exe` or `laszip64.exe`. It can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
+
+
+***
+#### Other
+
+
 ### Uncovered issues
 
 RSDB issues are managed on [GitHub](https://github.com/environmentalinformatics-marburg/rsdb/issues).  
