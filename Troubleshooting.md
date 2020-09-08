@@ -1,4 +1,5 @@
 ### Topics
+- [RSDB does not start with error: could not listen on port 8081](#rsdb-does-not-start-with-error-could-not-listen-on-port-8081)
 - [The Web interface is not displayed correctly or some data will not load](#The-Web-interface-is-not-displayed-correctly-or-some-data-will-not-load)
 - [Some layers are not listed on the web interface](#Some-layers-are-not-listed-on-the-web-interface)
 - [After point cloud LAS or LAZ files import to a new layer projection information is missing](#After-point-cloud-LAS-or-LAZ-files-import-to-a-new-layer-projection-information-is-missing)
@@ -9,6 +10,18 @@
 - [Uncovered issues](#uncovered-issues)
 
 ***
+### RSDB does not start with error: could not listen on port 8081
+**Reason:**
+The RSDB network port is already used by another application or another instance of RSDB.
+
+**Solution:**
+Try to identify the application that is bound to the network port and stop that application and then try to start RSDB server.  
+To identify the application you may open the port in your browser. e.g. for port 8081 type http://127.0.0.1:8081 and check what application is shown.
+
+
+Or change RSDB server [configuration](https://environmentalinformatics-marburg.github.io/rsdb/docs/config.yaml) to a free network port. e.g. "port: 8087" and then try to start RSDB server.
+
+***
 ### The Web interface is not displayed correctly or some data will not load
 **Reason:**
 There may be a problem with network connection to RSDB server or RSDB server is not running or not responsive.
@@ -17,6 +30,9 @@ There may be a problem with network connection to RSDB server or RSDB server is 
 - Try reloading the web interface by your browser refresh-button or by pressing the refresh-key ("F5").
 - If RSDB is running locally check if it is actually running.
 - If RSDB is running locally try to stop and start RSDB server again.
+
+
+
 
 ***
 ### Some layers are not listed on the web interface
