@@ -2,6 +2,6 @@
 
 This wiki contains detailed descriptions of RSDB.
 
-Detailed description of [Point cloud indices](Point-cloud-indices)
+- **[Point cloud indices](Point-cloud-indices)** description
 
-[Troubleshooting](Troubleshooting)
+- **[Troubleshooting](Troubleshooting)**
