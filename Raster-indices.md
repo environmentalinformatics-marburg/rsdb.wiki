@@ -1,1 +1,11 @@
 NDVI
+
+EVI
+
+EVI2
+
+SAVI
+
+MPRI
+
+TGI
