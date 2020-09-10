@@ -178,11 +178,11 @@ If projection is unknown or not needed
 ### WMS view in QGIS does not show updated raster layer data
 
 **Reason:**
-[QGIS](https://www.qgis.org) does cache data received over network and often Qgis does not automatically load updated data.
+[QGIS](https://www.qgis.org) does cache data received over network and often QGIS does not automatically load updated data.
 
 **Solution:**
-In Qgis go to `Settings - Options - Network - Cache settings - "reverse arrow"-button (clear cache)`  
-Close Qgis and start it again. Now updated (meta)-data on WMS connections will be loaded.
+In QGIS go to `Settings - Options - Network - Cache settings - "reverse arrow"-button (clear cache)`  
+Close QGIS and start it again. Now updated (meta)-data on WMS connections will be loaded.
 
 
 ***
