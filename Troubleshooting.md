@@ -22,6 +22,7 @@
 
 #### Raster
 - [Missing projection information](#missing-projection-information)
+- [WMS view in QGIS does not show updated raster layer data](#wms-view-in-qgis-does-not-show-updated-raster-layer-data)
 
 
 #### Other
@@ -171,6 +172,17 @@ If projection is known
 If projection is unknown or not needed
 - You are able to show raster data in the viewer, but background maps are not available.
 - You can process the data, but reprojection of other data to this layer, e.g. vector data, is no available.
+
+
+***
+### WMS view in QGIS does not show updated raster layer data
+
+**Reason:**
+[QGIS](https://www.qgis.org) does cache data received over network and often Qgis does not automatically load updated data.
+
+**Solution:**
+In Qgis go to `Settings - Options - Network - Cache settings - "reverse arrow"-button (clear cache)`  
+Close Qgis and start it again. Now updated (meta)-data on WMS connections will be loaded.
 
 
 ***
