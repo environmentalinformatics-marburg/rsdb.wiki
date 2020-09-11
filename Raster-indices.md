@@ -33,11 +33,22 @@ A formula is composed of following components:
 | **Exponentiation** | `b1^b2`, `r670^2` |
 | **Composition** and **parentheses** | `2.5 * ((r800 - r680) / (r800 + r680 + 1))` |
 | **Sets of bands** | `[b1, b2, b3]`, `[b1, (r800 - r680) / (r800 + r680), b3]` |
-| **Normalised difference** | normalised_difference(r800, r680) |
-| **Normalised ratio** | normalised_ratio(r800, r680) |
-| **PCA** | pca([b1,b2,b3,b4,b5]) |
-| **Black point compensation** | black_point_compensation(b1) |
-| **Gap filling** | gap_filling(r800, 7) |
+| **Range of bands** | `[b1 : b7]`, `[b50 : b100]` |
+
+Functions:
+
+| Function | Example | Description
+| ------------- | ------------- | ------------- |
+| black_point_compensation([BAND_A, BAND_B, ...])  | `black_point_compensation(b1)` | Align band values to zero based on minimum value |
+| euclidian_distance(BAND_A) | `euclidian_distance(b1)` | Euclidean distance |
+| full_spectrum | `full_spectrum` | Select all spectral bands |
+| gap_filling([BAND_A, BAND_B, ...], GAP_SIZE) | `gap_filling(r800)`, `gap_filling(b1, 7)` | Fill pixel gaps by mean of adjacent pixels |
+| normalised_difference(BAND_A, BAND_B) | `normalised_difference(r800, r680)` | Normalised difference of two bands |
+| normalised_ratio(BAND_A, BAND_B) | `normalised_ratio(r800, r680)` | Normalised ratio of two bands |
+| pca([BAND_A, BAND_B, ...])  | `pca([b1,b2,b3,b4,b5])` | Principal component analysis |
+
+
+
 
 
 
