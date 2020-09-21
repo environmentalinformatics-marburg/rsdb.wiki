@@ -40,7 +40,7 @@ Functions:
 | Function | Example | Description
 | ------------- | ------------- | ------------- |
 | black_point_compensation([BAND_A, BAND_B, ...])  | `black_point_compensation(b1)` | Align band values to zero based on minimum value |
-| euclidian_distance(BAND_A) | `euclidian_distance(b1)` | Euclidean distance |
+| euclidian_distance([BAND_A, BAND_B, ...]) | `euclidian_distance([b1,b2,b3])` | Per pixel [Euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance) |
 | full_spectrum | `full_spectrum` | Select all spectral bands |
 | gap_filling([BAND_A, BAND_B, ...], GAP_SIZE) | `gap_filling(r800)`, `gap_filling(b1, 7)` | Fill pixel gaps by mean of adjacent pixels |
 | normalised_difference(BAND_A, BAND_B) | `normalised_difference(r800, r680)` | Normalised difference of two bands |
