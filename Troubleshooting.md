@@ -25,6 +25,9 @@
 - [WMS view in QGIS does not show updated raster layer data](#wms-view-in-qgis-does-not-show-updated-raster-layer-data)
 
 
+#### R-package
+- [After R-package update loading the package fails](after-r-package-update-loading-the-package-fails)
+
 #### Other
 
 - [Uncovered issues](#uncovered-issues)
@@ -183,6 +186,25 @@ If projection is unknown or not needed
 **Solution:**
 In QGIS go to `Settings - Options - Network - Cache settings - "reverse arrow"-button (clear cache)`  
 Close QGIS and start it again. Now updated (meta)-data on WMS connections will be loaded.
+
+***
+#### R-package
+
+
+### After R-package update loading the package fails
+
+**Reason:**
+You updated to latest version:
+```R
+if(!require("remotes")) install.packages("remotes")
+remotes::install_github("environmentalinformatics-marburg/rsdb/r-package")
+```
+And then loading RSDB package fails `library(RSDB)`
+
+**Solution:**
+The RSDB package may be not fully replaced by new version in memory.  
+Just restart R environment. Then `library(RSDB)` should work again.  
+(in `RStudio` - `Session` - `Terminate R`)
 
 
 ***
