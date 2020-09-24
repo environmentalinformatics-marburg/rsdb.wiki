@@ -26,7 +26,7 @@
 
 
 #### R-package
-- [After R-package update loading the package fails](after-r-package-update-loading-the-package-fails)
+- [After R-package update loading the package fails](#after-r-package-update-loading-the-package-fails)
 
 #### Other
 
