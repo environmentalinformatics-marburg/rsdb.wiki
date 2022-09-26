@@ -18,3 +18,5 @@ In addition to the custom role list of each user account, the role named after t
 |:-:|:-:|:-:|
 | **admin** | Layer and contained data can be accessed but not modified.      | *all access rights*       |
 | (user name) | Roles of same name can be used in layer role lists.      | *role*       |
+
+For new created layers, the owner of the user name role is set. If the new created layer is derived from another layer, in addition, read and modify roles of the other layer are copied.
