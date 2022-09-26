@@ -4,7 +4,7 @@ RSDB layers have lists of roles. If roles of an user account match one role of a
 
 Layers have three types of role lists:
 
-| Role list        | Access    | Privileges |
+| Layer role list        | Access    | Privileges |
 |--------------|-----------|------------|
 | **read** | Layer and contained data can be accessed but not modified.      | *least access rights*       |
 | **modify** | In addition to **read** roles, data can be modified.      | *more access rights*       |
