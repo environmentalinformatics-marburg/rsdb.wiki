@@ -14,7 +14,7 @@ The special role `admin` allows any type of access *(all access rights)*. So, if
 
 In addition to the custom role list of each user account, the role named after the user name is included for each user account. So, if a layer contains a role named same as a user account name the that accoun is granted access to that layer.
 
-| Special role | Access    | Privileges |
+| Built-in role | Access    | Privileges |
 |--------------|-----------|------------|
 | **admin** | Layer and contained data can be accessed but not modified.      | *all access rights*       |
 | (user name) | Roles of same name can be used in layer role lists.      | *role*       |
