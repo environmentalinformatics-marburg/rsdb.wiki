@@ -12,7 +12,7 @@ Layers have three types of role lists:
 
 The special role `admin` allows any type of access *(all access rights)*. So, if an user account possesses the `admin` role, it is allowed everything. In particular `admin` role is allowed to change **owner** role lists of layers.
 
-In addition to the custom role list of each user account, the role named after the user name is included for each user account. So, if a layer contains a role named same as a user account name the that accoun is granted access to that layer.
+In addition to the custom role list of each user account, the role named after the user name is included for each user account. So, if a layer contains a role named same as a user account name then that account is granted access to that layer.
 
 | Built-in role | Access    | Privileges |
 |:-:|:-:|:-:|
