@@ -8,4 +8,6 @@ This wiki contains detailed descriptions of RSDB.
 
 - **[Raster indices](Raster-indices)**
 
+- **[HTTPS certificate management](HTTPS-certificate-management)**
+
 - **[Troubleshooting](Troubleshooting)**
