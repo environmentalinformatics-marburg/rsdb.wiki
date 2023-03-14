@@ -4,7 +4,10 @@ The encryption password of this file needs to be placed at the config file `conf
 
 ***
 
+If you have the **PKCS #12** certificate already, you may use the openssl commands to check your certificate for correctness, e.g. correct password.
+
 How to create a suitable certificate file depends on the certificate you have. The following steps may guide you from a typically used **X.509** certificate with separate certificate **root chain** to the encrypted **PKCS #12** certificate file.
+
 
 Following intput files are presumed:
 - **key.pem** private key
