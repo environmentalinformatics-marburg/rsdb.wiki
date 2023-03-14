@@ -41,5 +41,5 @@ openssl pkcs12 -info -in cert-NAME-full.p12
 
 ***
 
-**Alternatively** to HTTPS management inside of RSDB server, you may consider to use an external application to apply HTTPS to HTTP RSDB connections, e.g. with an application proxy [Traefik](https://doc.traefik.io/traefik/).
+**Alternatively** to HTTPS management inside of RSDB server, you may consider to use an external application to apply HTTPS to HTTP RSDB connections, e.g. with an **application proxy** [Traefik](https://doc.traefik.io/traefik/).
 
