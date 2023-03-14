@@ -7,28 +7,29 @@ The encryption password of this file needs to be placed at the config file `conf
 How to create a suitable certificate file depends on the certificate you have. The following steps may guide you from a typically used **X.509** certificate with separate certificate **root chain** to the encrypted **PKCS #12** certificate file.
 
 ```bash
-# show signed zertificate:
+# Show signed zertificate.
 openssl x509 -in cert-NAME.pem -text -noout
 
-# show root zertificate chain:
+# Show root zertificate chain.
 openssl x509 -in chain.pem -text -noout > text.txt
 
-# verify certificate with chain:
+# Verify certificate with chain.
 openssl verify -CAfile chain.pem cert-NAME.pem
 
-# merge root zertificate chain and signed zertificate:
+# Merge root zertificate chain and signed zertificate.
 cat chain.pem cert-NAME.pem > cert-NAME-chain.pem
 
-# show certificate with root chain:
+# Show certificate with root chain.
 openssl x509 -in cert-NAME-chain.pem -text -noout
 
-# export to pkcs12
+# Export to pkcs12.
 openssl pkcs12 -export -clcerts -inkey key.pem -in cert-NAME-chain.pem -out cert-NAME-full.p12 -name "Name"
 
-# show pkcs12
+# Show pkcs12.
 openssl pkcs12 -info -in cert-NAME-full.p12
 
-# rename the cert-NAME-full.p12 file to keystore and place it at RSDB folder. Write the password of the keystore into config.yaml.
+# Rename the cert-NAME-full.p12 file to keystore and place it at RSDB folder.
+# Write the password of the keystore into config.yaml.
 ```
 
 
