@@ -6,6 +6,12 @@ The encryption password of this file needs to be placed at the config file `conf
 
 How to create a suitable certificate file depends on the certificate you have. The following steps may guide you from a typically used **X.509** certificate with separate certificate **root chain** to the encrypted **PKCS #12** certificate file.
 
+Following intput files are presumed:
+- **key.pem** private key
+- **cert-NAME.pem** certificate of the key
+- **chain.pem** root certificate chain of the certificate
+
+
 ```bash
 # Show signed zertificate.
 openssl x509 -in cert-NAME.pem -text -noout
