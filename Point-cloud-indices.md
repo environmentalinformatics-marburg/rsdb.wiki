@@ -181,6 +181,9 @@
 | [dtm_surface_area](Point-cloud-index-dtm) | surface area of DTM raster pixels |
 | [dtm_surface_ratio](Point-cloud-index-dtm) | surface area ratio of DTM raster pixels |
 | [LAI](Point-cloud-index-LAI) | Leaf-area index, from Getzin et al., with k=0.3, h.bin=1, GR.threshold=5 (based on CHM raster pixels) |
+| [ENL0](Point-cloud-index-ENL) | Effective number of layers (ENL) with Hill-Number 0D. |
+| [ENL1](Point-cloud-index-ENL) | Effective number of layers (ENL) with Hill-Number 1D. |
+| [ENL2](Point-cloud-index-ENL) | Effective number of layers (ENL) with Hill-Number 2D. |
 | [point_count](Point-cloud-index-point) | number of LiDAR points |
 | [point_coverage](Point-cloud-index-point) | ratio of area that is covered by LiDAR points (based on 1x1 meter pixel raster, if in one pixel is no point, pixel is not covered) |
 | [point_density](Point-cloud-index-point) | density of LiDAR points (points per m² in bounding box) |
