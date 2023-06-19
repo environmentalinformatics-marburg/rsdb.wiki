@@ -1,5 +1,6 @@
 [**RSDB wiki**](./)  
-[Access control](Access-control)     
+[Access control](Access-control)  
+[Layer discoverability](Layer-discoverability)    
 [Point cloud indices](Point-cloud-indices)  
 [Raster indices](Raster-indices)  
 [HTTPS certificate management](HTTPS-certificate-management)     
