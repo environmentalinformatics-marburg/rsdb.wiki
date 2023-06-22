@@ -32,7 +32,7 @@
 
 #### Other
 
-- [Uncovered issues](#uncovered-issues)
+- [Open issues](#open-issues)
 
 ***
 #### General
@@ -234,7 +234,7 @@ Just restart R environment. Then `library(RSDB)` should work again.
 #### Other
 
 
-### Uncovered issues
+### Open issues
 
 RSDB issues are managed on [GitHub](https://github.com/environmentalinformatics-marburg/rsdb/issues).  
 
