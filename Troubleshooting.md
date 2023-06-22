@@ -47,6 +47,15 @@ On newer Debian versions, e.g. on Ubuntu 22.04LTS, libgdal-java has been deactiv
 You need to manually insert the package libgdal-java in the correct version.  
 A package for Ubuntu 22.04LTS is avaiable here: [http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/](http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/)
 
+Extract the archive:
+```bash
+tar -ztvf backup.tgz
+```
+Place files in same system folders as in the archive:
+```bash
+/usr/lib/jni/libgdalalljni.so
+/usr/share/java/gdal.jar
+```
 
 ***
 
