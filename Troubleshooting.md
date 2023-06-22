@@ -51,7 +51,7 @@ First install GDAL:
 sudo apt install libgdal-dev
 ```
   
-A libgdal-java package for Ubuntu 22.04LTS is avaiable here: [http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/](http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/)
+A libgdal-java package for Ubuntu 22.04LTS is avaiable [here](https://github.com/environmentalinformatics-marburg/rsdb-data/tree/master/os_packages) origin: [http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/](http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/)
 
 Extract the archive:
 ```bash
