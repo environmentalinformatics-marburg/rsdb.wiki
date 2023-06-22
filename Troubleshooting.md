@@ -187,7 +187,8 @@ One of the following three solutions:
 ### Import of point cloud '.laz' files fails
 
 **Reason:**
-Bugs in an external library may lead to failed read of compressed LAZ files. As soon as the external library updates we will update it in RSDB. Uncompressed LAS files, '.las', are read without external library.
+Bugs in an external library may lead to failed read of compressed LAZ files. As soon as the external library updates we will update it in RSDB. Uncompressed LAS files, '.las', are read without external library.  
+*Note: With the current RSDB version, we have not encountered any unsupported LAZ files.*
 
 **Solution:**
 Convert LAZ files to LAS files and import LAS files in RSDB.  
