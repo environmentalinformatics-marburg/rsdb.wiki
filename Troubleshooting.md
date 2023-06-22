@@ -2,6 +2,7 @@
 
 #### General
 
+- [Unable to locate package libgdal-java](#unable-to-locate-package-libgdal-java)
 - [The Web interface is not displayed correctly or some data will not load](#The-Web-interface-is-not-displayed-correctly-or-some-data-will-not-load)
 - [RSDB does not start with error: could not listen on port 8081](#rsdb-does-not-start-with-error-could-not-listen-on-port-8081)
 - [Some layers are not listed on the web interface](#Some-layers-are-not-listed-on-the-web-interface)
@@ -37,6 +38,17 @@
 ***
 #### General
 
+### Unable to locate package libgdal-java
+**Reason:**
+Following RSDB install instructions, installation of `libgdal-java` package fails with message `Unable to locate package libgdal-java`.  
+On newer Debian versions, e.g. on Ubuntu 22.04LTS, libgdal-java has been deactiviated, for details see discussion https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=947960
+
+**Solution:**
+You need to manually insert the package libgdal-java in the correct version.  
+A package for Ubuntu 22.04LTS is avaiable here: [http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/](http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/)
+
+
+***
 
 ### The Web interface is not displayed correctly or some data will not load
 **Reason:**
