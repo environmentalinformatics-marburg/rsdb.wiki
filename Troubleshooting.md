@@ -99,7 +99,10 @@ Start RSDB again. RSDB automatically recognizes removed folders and removes cata
 After layer creation the ID of the layer is fixed.  
 *Note: On the web interface layers are displayed by title that is, in difference to ID, changeable at the web interface.*
 
-**Solution:**
+**Solution 1:**
+On the web interface `TOOLS`-tab `TASK CREATION` apply the task `rename` on a specific layer.
+
+_**OR**_ **Solution 2:**  
 Stop RSDB server. At RSDB folder there are subfolders containing the layers separated by layer type.
 
 RSDB subfolders:
