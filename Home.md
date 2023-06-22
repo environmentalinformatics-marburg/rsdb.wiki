@@ -6,6 +6,8 @@ This wiki contains detailed descriptions of RSDB.
 
 - **[Layer discoverability](Layer-discoverability)**
 
+- **[Layer meta data](Layer-meta-data)**    
+
 - **[Point cloud indices](Point-cloud-indices)**
 
 - **[Raster indices](Raster-indices)**
