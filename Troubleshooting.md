@@ -23,6 +23,7 @@
 #### Raster
 - [Missing projection information](#missing-projection-information)
 - [WMS view in QGIS does not show updated raster layer data](#wms-view-in-qgis-does-not-show-updated-raster-layer-data)
+- [For WMS or WCS a reprojection different to the layer projection is needed](#for-wms-or-wcs-a-reprojection-different-to-the-layer-projection-is-needed)
 
 
 #### R-package
@@ -189,6 +190,15 @@ If projection is unknown or not needed
 **Solution:**
 In QGIS go to `Settings - Options - Network - Cache settings - "reverse arrow"-button (clear cache)`  
 Close QGIS and start it again. Now updated (meta)-data on WMS connections will be loaded.
+
+***
+### For WMS or WCS a reprojection different to the layer projection is needed
+
+**Reason:**
+You need to use an application to connect by WMS or WCS to RSDB and the application expects a specific projection.
+
+**Solution:**
+On the web interface raster layer detail page, section `actions`, `custom WMS` or `custom WCS`-button, set the needed EPSG reprojection.
 
 ***
 #### R-package
