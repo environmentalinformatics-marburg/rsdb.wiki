@@ -159,6 +159,7 @@ RSDB subfolders:
 * `pointdb` for PointDB (obsolete type of point cloud data)
 * `rasterdb` for RasterDB (raster data)
 * `vectordb` for VectorDB (vector data: points, lines, polygons) (ROI and POI layers are implicit vector layers)
+* `voxeldb` for VoxelDB (voxel data)
 
 Within that subfolders, folders named with the layer IDs are contained. All data of a layer is contained in that folder.  
 
