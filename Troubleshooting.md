@@ -24,6 +24,7 @@
 - [Missing projection information](#missing-projection-information)
 - [WMS view in QGIS does not show updated raster layer data](#wms-view-in-qgis-does-not-show-updated-raster-layer-data)
 - [For WMS or WCS a reprojection different to the layer projection is needed](#for-wms-or-wcs-a-reprojection-different-to-the-layer-projection-is-needed)
+- [For WMS or WCS the default processing settings are not suitable](#for-wms-or-wcs-the-default-processing-settings-are-not-suitable)
 
 
 #### R-package
@@ -199,6 +200,15 @@ You need to use an application to connect by WMS or WCS to RSDB and the applicat
 
 **Solution:**
 On the web interface raster layer detail page, section `actions`, `custom WMS` or `custom WCS`-button, set the needed EPSG reprojection.
+
+***
+### For WMS or WCS the default processing settings are not suitable
+
+**Reason:**
+For example, the WMS dynamic visualisation is not suitable, a static value range visualisation is needed.
+
+**Solution:**
+On the web interface raster layer detail page, section `actions`, `custom WMS` or `custom WCS`-button, set the specific settings.
 
 ***
 #### R-package
