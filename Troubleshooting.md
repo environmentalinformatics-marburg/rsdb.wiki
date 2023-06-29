@@ -63,7 +63,7 @@ Place files in same system folders as in the archive:
 /usr/share/java/gdal.jar
 ```
 
-**Alternative solution**: You may [build GDAL from source including Java bindings](../Build-GDAL-from-source).
+**Alternative solution**: You may [build GDAL from source including Java bindings](Build-GDAL-from-source).
 
 ***
 
