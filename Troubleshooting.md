@@ -51,7 +51,7 @@ First install GDAL:
 sudo apt install libgdal-dev
 ```
   
-A libgdal-java package for Ubuntu 22.04 LTS is avaiable [here](https://github.com/environmentalinformatics-marburg/rsdb-data/tree/master/os_packages)  gdal-3.4.3%2Bdfsg-java.20220622.tgz  origin: [http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/](http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/)
+A libgdal-java package for **Ubuntu 22.04 LTS** is avaiable [here](https://github.com/environmentalinformatics-marburg/rsdb-data/tree/master/os_packages)  gdal-3.4.3%2Bdfsg-java.20220622.tgz  origin: [http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/](http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/)
 
 Extract the archive:
 ```bash
@@ -64,7 +64,7 @@ Place files in same system folders as in the archive:
 ```
 
 
-A libgdal-java package for Ubuntu 24.04 LTS is avaiable [here](https://github.com/environmentalinformatics-marburg/rsdb-data/tree/master/os_packages) origin: [https://download.rasdaman.org/installer/tpinstaller/ubuntu2404/](https://download.rasdaman.org/installer/tpinstaller/ubuntu2404/)
+A libgdal-java package for **Ubuntu 24.04 LTS** is avaiable [here](https://github.com/environmentalinformatics-marburg/rsdb-data/tree/master/os_packages) origin: [https://download.rasdaman.org/installer/tpinstaller/ubuntu2404/](https://download.rasdaman.org/installer/tpinstaller/ubuntu2404/)
 
 Extract the archive:
 ```bash
