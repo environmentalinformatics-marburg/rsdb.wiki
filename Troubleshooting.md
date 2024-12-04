@@ -51,7 +51,7 @@ First install GDAL:
 sudo apt install libgdal-dev
 ```
   
-A libgdal-java package for Ubuntu 22.04LTS is avaiable [here](https://github.com/environmentalinformatics-marburg/rsdb-data/tree/master/os_packages) origin: [http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/](http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/)
+A libgdal-java package for Ubuntu 22.04 LTS is avaiable [here](https://github.com/environmentalinformatics-marburg/rsdb-data/tree/master/os_packages)  gdal-3.4.3%2Bdfsg-java.20220622.tgz  origin: [http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/](http://ftp1.us.debian.org/pub/osgeo/download/livedvd/data/gdal/)
 
 Extract the archive:
 ```bash
@@ -62,6 +62,21 @@ Place files in same system folders as in the archive:
 /usr/lib/jni/libgdalalljni.so
 /usr/share/java/gdal.jar
 ```
+
+
+A libgdal-java package for Ubuntu 24.04 LTS is avaiable [here](https://github.com/environmentalinformatics-marburg/rsdb-data/tree/master/os_packages) origin: [https://download.rasdaman.org/installer/tpinstaller/ubuntu2404/](https://download.rasdaman.org/installer/tpinstaller/ubuntu2404/)
+
+Extract the archive:
+```bash
+unzip *.zip
+```
+Place files in the system folders:
+```bash
+/usr/share/java/gdal.jar
+/usr/lib/jni/libgdalalljni.so
+/usr/lib/x86_64-linux-gnu/libgdal.so.34.3.8.4
+```
+Further Ubuntu versions packages may be available: [https://download.rasdaman.org/installer/tpinstaller/](https://download.rasdaman.org/installer/tpinstaller/)
 
 **Alternative solution**: You may [build GDAL from source including Java bindings](Build-GDAL-from-source).
 
