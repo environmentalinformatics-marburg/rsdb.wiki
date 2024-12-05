@@ -74,7 +74,7 @@ Place files in the system folders:
 ```bash
 /usr/share/java/gdal.jar
 /usr/lib/jni/libgdalalljni.so
-/usr/lib/x86_64-linux-gnu/libgdal.so.34.3.8.4
+/usr/lib/x86_64-linux-gnu/libgdal.so.34.3.8.4   # (optional)
 ```
 Further Ubuntu versions packages may be available: [https://download.rasdaman.org/installer/tpinstaller/](https://download.rasdaman.org/installer/tpinstaller/)
 
