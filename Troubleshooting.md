@@ -125,6 +125,16 @@ See [Ubuntu network management](https://github.com/environmentalinformatics-marb
 
 
 ***
+### HTTPS port number is provided but HTTPS is not served
+**Reason:**
+There may be an error in your certificate setup. At RSDB start, when there is the message 'WARNING: The certificate key store file 'keystore' does not exist => no HTTPS' the needed keystore file is missing.
+
+**Solution:**
+See [HTTPS certificate management](https://github.com/environmentalinformatics-marburg/rsdb/wiki/HTTPS-certificate-management)
+
+
+
+***
 ### Some layers are not listed on the web interface
 **Reason:**
 The list of layers may be not up to date, e.g. a RSDB task created a new layer.
