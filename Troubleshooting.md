@@ -105,6 +105,24 @@ Or change RSDB server [configuration](https://environmentalinformatics-marburg.g
 
 
 ***
+### RSDB does not start with error: could not listen on port 80: Permission denied (Bind failed)
+**Reason:**
+Low port numbers are not allowed for nomal users.
+
+**Solution:**
+See [Ubuntu network management](https://github.com/environmentalinformatics-marburg/rsdb/wiki/Ubuntu-network-management)
+
+
+***
+### I want RSDB URLs without port numbers.
+**Reason:**
+There are default port numbers for HTTP and HTTPS.
+
+**Solution:**
+See [Ubuntu network management](https://github.com/environmentalinformatics-marburg/rsdb/wiki/Ubuntu-network-management)
+
+
+***
 ### Some layers are not listed on the web interface
 **Reason:**
 The list of layers may be not up to date, e.g. a RSDB task created a new layer.
