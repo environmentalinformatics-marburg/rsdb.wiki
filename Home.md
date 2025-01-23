@@ -14,4 +14,6 @@ This wiki contains detailed descriptions of RSDB.
 
 - **[HTTPS certificate management](HTTPS-certificate-management)**
 
+- **[Ubuntu network management](Ubuntu-network-management)**  
+
 - **[Troubleshooting](Troubleshooting)**
