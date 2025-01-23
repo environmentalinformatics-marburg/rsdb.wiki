@@ -10,7 +10,8 @@ To use port **port 80** and **port 443** in RSDB you may create internal port fo
 **port 443** (public HTTPS port) to --> **port 8443** (internal RSDB HTTPS port)
 
 You may use **iptables** directly. *For a recommended way see section ufw firewall.*  
-Following iptables rules are directly applied but removed after reboot. To add the rules permanently, you need additional commands.
+Following iptables rules are directly applied but removed after reboot.  
+To add the rules permanently, you need additional commands.
 ```bash
 sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080  
 sudo iptables -t nat -A PREROUTING -p tcp --dport 443 -j REDIRECT --to-port 8443  
