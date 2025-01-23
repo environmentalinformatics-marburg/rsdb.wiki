@@ -4,7 +4,9 @@
 
 - [Unable to locate package libgdal-java](#unable-to-locate-package-libgdal-java)
 - [The Web interface is not displayed correctly or some data will not load](#The-Web-interface-is-not-displayed-correctly-or-some-data-will-not-load)
-- [RSDB does not start with error: could not listen on port 8081](#rsdb-does-not-start-with-error-could-not-listen-on-port-8081)
+- [RSDB does not start with error: could not listen on port 8081](#rsdb-does-not-start-with-error-could-not-listen-on-port-80-permission-denied-bind-failed)
+- [RSDB does not start with error: could not listen on port 80: Permission denied (Bind failed)](#rsdb-does-not-start-with-error-could-not-listen-on-port-8081)
+- [I want RSDB URLs without port numbers](#i-want-rsdb-urls-without-port-numbers)
 - [Some layers are not listed on the web interface](#Some-layers-are-not-listed-on-the-web-interface)
 
 
@@ -114,7 +116,7 @@ See [Ubuntu network management](https://github.com/environmentalinformatics-marb
 
 
 ***
-### I want RSDB URLs without port numbers.
+### I want RSDB URLs without port numbers
 **Reason:**
 There are default port numbers for HTTP and HTTPS.
 
