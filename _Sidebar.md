@@ -5,4 +5,5 @@
 [Point cloud indices](Point-cloud-indices)  
 [Raster indices](Raster-indices)  
 [HTTPS certificate management](HTTPS-certificate-management)     
+[Ubuntu network management](Ubuntu-network-management)  
 [Troubleshooting](Troubleshooting)  
