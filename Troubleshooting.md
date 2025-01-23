@@ -7,6 +7,7 @@
 - [RSDB does not start with error: could not listen on port 8081](#rsdb-does-not-start-with-error-could-not-listen-on-port-80-permission-denied-bind-failed)
 - [RSDB does not start with error: could not listen on port 80: Permission denied (Bind failed)](#rsdb-does-not-start-with-error-could-not-listen-on-port-8081)
 - [I want RSDB URLs without port numbers](#i-want-rsdb-urls-without-port-numbers)
+- [HTTPS port number is provided but HTTPS is not served](#https-port-number-is-provided-but-https-is-not-served)
 - [Some layers are not listed on the web interface](#Some-layers-are-not-listed-on-the-web-interface)
 
 
