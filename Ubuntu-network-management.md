@@ -23,5 +23,37 @@ Here we configure the firewall **[ufw](https://wiki.ubuntuusers.de/ufw)** for us
 
 **Attention**: An activated ufw **blocks everything** from the outside, including **SSH**, and a connection is no longer possible. It is best to do a backup to revert the following steps if something goes wrong, e.g. for a VM system, take a snapshot of the VM image first!
 
+Add ufw rules for SSH, activate ufw and add ufw rules for RSDB:
+```bash
+# Show ufw status
+sudo ufw status
 
+# At first allow ssh!
+sudo ufw allow ssh
+
+# Or if there is no ssh profile
+sudo ufw allow 22/tcp
+
+# After adding ssh rule, start ufw
+sudo ufw enable
+
+# Show ufw status
+sudo ufw status
+
+# Reboot to check everything is OK
+sudo reboot
+
+# Show ufw status
+sudo ufw status
+
+# Add the RSDB ports that you provided in config.yaml
+sudo ufw allow 8080/tcp
+sudo ufw allow 8443/tcp
+
+# Show ufw status
+sudo ufw status
+
+# Reboot to check everything is OK
+sudo reboot
+```
 
