@@ -1,3 +1,4 @@
+## Web browser connectivity
 Internet default port for **HTTP** is **port 80** and default port for **HTTPS** is **port 443**. In a web browser you do not need to type the port numbers when that default ports are used.
 
 Binding to low port numbers like **port 80** and **port 443** is allowed for root or sudo users only. You would need to run RSDB as root or sudo.  
