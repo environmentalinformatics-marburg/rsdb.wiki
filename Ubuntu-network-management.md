@@ -18,7 +18,7 @@ sudo iptables -t nat -A PREROUTING -p tcp --dport 443 -j REDIRECT --to-port 8443
 ```
 
 ## ufw firewall
-It is recomended to atcivate a firewall on your server.  
+It is recomended to activate a firewall on your server.  
 Here we configure the firewall **[ufw](https://wiki.ubuntuusers.de/ufw)** for usage with **SSH** and for RSDB.
 
 **Attention**: An activated ufw **blocks everything** from the outside, including **SSH**, and a connection is no longer possible. It is best to do a backup to revert the following steps if something goes wrong, e.g. for a VM system, take a snapshot of the VM image first!
