@@ -128,7 +128,9 @@ See [Ubuntu network management](https://github.com/environmentalinformatics-marb
 ***
 ### HTTPS port number is provided but HTTPS is not served
 **Reason:**
-There may be an error in your certificate setup. At RSDB start, when there is the message 'WARNING: The certificate key store file 'keystore' does not exist => no HTTPS' the needed keystore file is missing.
+There may be an error in your certificate setup.    
+At RSDB start, when there is the message 'WARNING: The certificate key store file 'keystore' does not exist => no HTTPS' the needed keystore file is missing.  
+At RSDB start, when there is the message 'keystore password was incorrect' or 'failed to decrypt safe contents entry' or 'Given final block not properly padded. Such issues can arise if a bad key is used during decryption.' the yaml entry for the keystore password for the exiting keystore file may be wrong.
 
 **Solution:**
 See [HTTPS certificate management](https://github.com/environmentalinformatics-marburg/rsdb/wiki/HTTPS-certificate-management)
