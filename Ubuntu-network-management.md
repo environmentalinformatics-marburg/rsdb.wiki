@@ -56,4 +56,33 @@ sudo ufw status
 # Reboot to check everything is OK
 sudo reboot
 ```
+**Start RSDB** server and check with your web browser to access the RSDB port 8080 and port 8443.  
+At this point the port 80 and port 443 should not work.
 
+Add ufw port forwarding rules:
+Edit the file as root or sudo: `/etc/ufw/before.rules` e.g. `sudo mcedit /etc/ufw/before.rules`
+An unchanged file contains one section starting with `*filter` and ending with `COMMIT`
+At the end of the file after the `COMMIT` add a new section:
+```
+*nat
+:PREROUTING ACCEPT [0:0]
+-A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080
+COMMIT
+```
+```
+*nat
+:PREROUTING ACCEPT [0:0]
+-A PREROUTING -p tcp --dport 443 -j REDIRECT --to-port 8443
+COMMIT
+```
+Save the file and restart ufw:
+```bash
+sudo systemctl restart ufw
+sudo ufw reload
+sudo reboot
+```
+
+**Start RSDB** server and check with your web browser to access the RSDB ports 8080 and port 8443.  
+Now also check the port 80 and port 443 or the http and https URLs without port number, which now should work.
+  
+*ufw firewall allow rules for port 80 and port 443 are not needed as the port forwarding step is applied before the firewall rules.*
