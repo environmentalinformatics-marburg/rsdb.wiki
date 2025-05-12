@@ -27,6 +27,7 @@
 #### Raster
 - [Missing projection information](#missing-projection-information)
 - [WMS view in QGIS does not show updated raster layer data](#wms-view-in-qgis-does-not-show-updated-raster-layer-data)
+- [Layer view shows old data, no pixels at all or view is very slow](#layer-view-shows-old-data-no-pixels-at-all-or-view-is-very-slow)
 - [For WMS or WCS a reprojection different to the layer projection is needed](#for-wms-or-wcs-a-reprojection-different-to-the-layer-projection-is-needed)
 - [For WMS or WCS the default processing settings are not suitable](#for-wms-or-wcs-the-default-processing-settings-are-not-suitable)
 
@@ -272,6 +273,17 @@ If projection is unknown or not needed
 **Solution:**
 In QGIS go to `Settings - Options - Network - Cache settings - "reverse arrow"-button (clear cache)`  
 Close QGIS and start it again. Now updated (meta)-data on WMS connections will be loaded.
+
+***
+### Layer view shows old data, no pixels at all or view is very slow
+
+**Reason:**
+Normally, after data write to the layer the raster pyramid is updated per default. If this was not the case, the pyramid may not contain the newest data.
+
+**Solution:**
+Run the RasterDB task `rebuild_pyramid` to create the pyramid.  
+On the web interface `TOOLS`-tab `TASK CREATION` apply the RasterDB task `rebuild_pyramid` on a specific layer.  
+Or by R-script submit the task: `remotesensing$submit_task(task=list(task_rasterdb = 'rebuild_pyramid', rasterdb = rasterdb_name))`
 
 ***
 ### For WMS or WCS a reprojection different to the layer projection is needed
