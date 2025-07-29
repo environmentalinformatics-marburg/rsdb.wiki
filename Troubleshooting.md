@@ -20,8 +20,9 @@
 
 #### Pointcloud
 
-- [After point cloud file import to a new layer, projection information is missing ](#after-point-cloud-file-import-to-a-new-layer-projection-information-is-missing)
+- [Supported point cloud import formats](#supported-point-cloud-import-formats)
 - [Import of point cloud '.laz' files fails](#Import-of-point-cloud-laz-files-fails)
+- [After point cloud file import to a new layer, projection information is missing ](#after-point-cloud-file-import-to-a-new-layer-projection-information-is-missing)
 
 
 #### Raster
@@ -224,15 +225,14 @@ Start RSDB again. RSDB automatically recognizes inserted/removed folders and upd
 #### Pointcloud
 
 
-### After point cloud file import to a new layer, projection information is missing 
-**Reason:**
-In the source `.las` or `.laz` files projection information is missing or in an unsupported format.
+***
+### Supported point cloud import formats
 
-**Solution:**
-One of the following three solutions:  
-- On the web interface set the projection information of the layer after the data import.
-- At data import task specify projection parameters epsg and/or proj4.
-- Use [LAStools](https://github.com/LAStools/LAStools.github.io/tree/master/download) to set projection information to LAS/LAZ files, e.g. `las2las.exe -i *.laz -olaz -epsg 32632`. LAStools can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
+RSDB supports point cloud files for import:
+
+- **LAS** - uncompressed [ASPRS LAS Format](https://www.asprs.org/divisions-committees/lidar-division/laser-las-file-format-exchange-activities) - `FILENAME.las`
+- **LAZ** - compressed [LASzip](https://laszip.org/) - `FILENAME.laz`
+- **COPC** – compressed [Cloud Optimized Point Cloud](https://copc.io/) - `FILENAME.copc.laz`
 
 ***
 ### Import of point cloud '.laz' files fails
@@ -245,6 +245,17 @@ Bugs in an external library may lead to failed read of compressed LAZ files. As 
 Convert LAZ files to LAS files and import LAS files in RSDB.  
 laszip is needed for Format conversation from compressed '.laz' to uncompressed '.las'. It can be found here: [https://github.com/LAStools/LAStools.github.io/tree/master/download](https://github.com/LAStools/LAStools.github.io/tree/master/download)  
 download file: `laszip-cli.exe` or `laszip.exe` or `laszip64.exe`. It can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
+
+***
+### After point cloud file import to a new layer, projection information is missing 
+**Reason:**
+In the source `.las` or `.laz` files projection information is missing or in an unsupported format.
+
+**Solution:**
+One of the following three solutions:  
+- On the web interface set the projection information of the layer after the data import.
+- At data import task specify projection parameters epsg and/or proj4.
+- Use [LAStools](https://github.com/LAStools/LAStools.github.io/tree/master/download) to set projection information to LAS/LAZ files, e.g. `las2las.exe -i *.laz -olaz -epsg 32632`. LAStools can be run on linux with [Wine](https://wiki.ubuntuusers.de/Wine/).
 
 ***
 #### Raster
